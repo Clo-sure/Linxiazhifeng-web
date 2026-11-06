@@ -1,10 +1,39 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>linxiazhifeng-web</title>
+    <meta
+      name="description"
+      content="林下之风——名言与经典美文聚合阅读平台"
+    />
+    <meta name="theme-color" content="#087f65" />
+    <title>林下之风</title>
+
+    <!-- 霞鹜文楷：用于名言正文的楷体，异步加载不阻塞首屏 -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+
+    <!--
+      主题防闪烁：在 React 挂载之前就把 .dark 类加到 <html> 上，
+      否则深色模式用户会先看到一帧白色背景。
+      存储键必须和后续 src/hooks/use-theme 里的常量保持一致。
+    -->
+    <script>
+      ;(function () {
+        var theme = localStorage.getItem('linxiazhifeng-theme')
+        var isDark =
+          theme === 'system' || !theme
+            ? window.matchMedia('(prefers-color-scheme: dark)').matches
+            : theme === 'dark'
+        document.documentElement.classList.toggle('dark', isDark)
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>

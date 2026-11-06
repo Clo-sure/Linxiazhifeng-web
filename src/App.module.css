@@ -1,21 +1,25 @@
-/* App 组件的局部样式：类名会被编译成带哈希的唯一名字，不会影响其他组件 */
+/* App 占位页：全部使用设计变量，切主题时会自动变化 */
 
 .page {
   display: grid;
   place-items: center;
-  min-height: 100%;
-  padding: 24px;
+  min-height: 100vh;
+  padding: var(--layout-gutter);
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* 故意用中划线命名，用来验证 localsConvention: 'camelCaseOnly' 生效 */
+/* 中划线类名 → TSX 里写 styles.pageTitle（camelCaseOnly） */
 .page-title {
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 700;
-  color: #087f65;
+  color: var(--primary);
+  letter-spacing: 0.04em;
 }
 
 .page-hint {
   margin-top: 8px;
   font-size: 14px;
-  color: #536058;
+  color: var(--muted-foreground);
 }
