@@ -1,0 +1,21 @@
+/* App 组件的局部样式：类名会被编译成带哈希的唯一名字，不会影响其他组件 */
+
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: 24px;
+}
+
+/* 故意用中划线命名，用来验证 localsConvention: 'camelCaseOnly' 生效 */
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #087f65;
+}
+
+.page-hint {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #536058;
+}
