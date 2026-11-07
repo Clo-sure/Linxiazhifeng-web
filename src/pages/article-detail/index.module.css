@@ -1,0 +1,79 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-top: 8px;
+}
+
+.back {
+  align-self: flex-start;
+  font-size: 13px;
+  color: var(--muted-foreground);
+}
+
+.back:hover {
+  color: var(--primary);
+}
+
+.header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.title {
+  font-family: var(--font-quote);
+  font-size: clamp(24px, 4vw, 34px);
+  line-height: 1.5;
+}
+
+.meta {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.paragraph {
+  font-family: var(--font-quote);
+  font-size: 17px;
+  line-height: 2;
+  text-indent: 2em;
+}
+
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 64px 20px;
+  text-align: center;
+  background: var(--card);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.state-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.state-desc {
+  font-size: 13px;
+  color: var(--muted-foreground);
+}
+
+.retry {
+  margin-top: 8px;
+  padding: 8px 18px;
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 13px;
+}

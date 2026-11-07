@@ -1,0 +1,21 @@
+.footer {
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 20px var(--layout-gutter);
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+
+.meta {
+  opacity: 0.8;
+}

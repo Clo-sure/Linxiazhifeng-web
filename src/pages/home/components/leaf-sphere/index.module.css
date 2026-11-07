@@ -1,0 +1,8 @@
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  /* 允许指针事件做拖拽，但不触发页面滚动 */
+  touch-action: none;
+}
